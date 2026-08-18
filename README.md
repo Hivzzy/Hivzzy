@@ -9,8 +9,10 @@ Passionate about engineering scalable web applications, event management archite
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Work
 - 🌟 **[Workforce Coordination System](https://github.com/Hivzzy/workforce-coordination-system)** — Real-time event operations platform with interactive area layout design, intelligent staff assignment, and dynamic task management. *(Next.js, TypeScript, Tailwind CSS, Zustand)*
+- 💬 **[Socket.io Real-Time Chat](https://github.com/Hivzzy/socketio-simple-chat)** — Real-time bidirectional messaging platform built with Spring Boot, React, and WebSocket.
+- 🗄️ **[Go Database Utility](https://github.com/Hivzzy/create-db-go)** — Lightweight Go database connection & schema management utility.
 
 ---
 
@@ -40,16 +42,19 @@ Passionate about engineering scalable web applications, event management archite
 
 ---
 
-### 📊 GitHub Activity & Metrics
+### 📊 GitHub Activity & Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hivzzy&show_icons=true&theme=radical&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&bg_color=0f172a" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hivzzy&layout=compact&theme=radical&hide_border=true&title_color=38bdf8&text_color=94a3b8&bg_color=0f172a" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hivzzy&theme=react-dark&hide_border=true&area=true" width="100%" alt="Hivzzy Contribution Graph" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Hivzzy&theme=radical&hide_border=true" alt="Hivzzy GitHub Streak" width="60%" />
 </p>
 
 ---
 
-### 📬 Get in Touch
-- 💼 **LinkedIn:** [Hivzzy on LinkedIn](https://www.linkedin.com/)
-- 🌐 **GitHub:** [@Hivzzy](https://github.com/Hivzzy)
+### 📬 Connect with Me
+- 💼 **GitHub:** [@Hivzzy](https://github.com/Hivzzy)
+- 🌐 **Portfolio / Projects:** [Hivzzy Repositories](https://github.com/Hivzzy?tab=repositories)
 

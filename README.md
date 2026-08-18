@@ -42,14 +42,16 @@ Passionate about engineering scalable web applications, event management archite
 
 ---
 
-### 📊 GitHub Activity & Contribution Graph
+### 📊 GitHub Activity & Metrics
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hivzzy&theme=react-dark&hide_border=true&area=true" width="100%" alt="Hivzzy Contribution Graph" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Hivzzy&theme=radical&hide_border=true" alt="Hivzzy GitHub Streak" width="60%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Hivzzy&show_icons=true&theme=radical&hide_border=true" alt="Hivzzy GitHub Stats" height="165" />
+  &nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Hivzzy&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 ---
